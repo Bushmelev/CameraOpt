@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# data
+camera_images/
+calibration_old.yaml
+runs/
+calibration_runs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python tooling
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Project outputs
+*.h5
+*.hdf5
+!corners_selected_100.hdf5
+
+# py files
+calibration_opencv_baseline.py
+draw_chessboard_distortion.py
